@@ -66,8 +66,8 @@ export default function Home() {
         </p>
         <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-ui-muted">
           Legit ist eine Browser-Erweiterung, die Bias und einseitige Formulierungen direkt auf der Seite
-          kennzeichnet, die du gerade liest – unabhängig davon, welche Website das ist. Ein Klick zeigt dir
-          Kontext: warum eine Stelle auffällig ist, welche Position dagegensteht, und eine neutralere
+          kennzeichnet, die du gerade liest, unabhängig davon, welche Website das ist. Ein Klick gibt dir mehr
+          Kontext. Zum Beispiel warum eine Stelle auffällig ist, welche Position dagegensteht, und eine neutralere
           Formulierung, jeweils mit Quellen.
         </p>
 
@@ -117,9 +117,8 @@ export default function Home() {
           </div>
         </div>
 
-        <p className="mt-12 text-[12px] leading-snug text-ui-muted">
-          Legit befindet sich aktuell in aktiver Entwicklung. Der Schalter in der Kontrollleiste merkt sich
-          seinen Zustand geräteweit über alle vier Beispiele hinweg.
+        <p className="mt-12 text-[12px] leading-snug text-ui-muted text-center">
+          Legit befindet sich aktuell noch in Entwicklung.
         </p>
       </div>
     </div>
