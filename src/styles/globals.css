@@ -1,0 +1,119 @@
+@import 'tailwindcss';
+
+/* ===========================================================================
+   Zwei getrennte Design-Ebenen als CSS-Custom-Properties.
+   Ebene 1 (--editorial-*) = Content/Blog.  Ebene 2 (--ui-*) = Tool/Interface.
+
+   Konventionen (bewusst konsistent gehalten):
+   - Rechteckige Flächen (Panels, Buttons, Tabs, Karten, Drawer) → radius `--radius-ui`
+   - Pills/Chips und Punkte → `rounded-full`
+   - Keine Schatten – Abgrenzung erfolgt über Rahmen (`border`)
+   =========================================================================== */
+:root {
+  /* Ebene 1 – Content / Editorial */
+  --editorial-bg: #faf8f5;
+  --editorial-text: #1a1a18;
+  --editorial-accent: #a1522d;
+  --editorial-muted: #6f6a62;
+
+  /* Ebene 2 – Tool / Interface */
+  --ui-bg: #ffffff;
+  --ui-panel: #f8fafc;
+  --ui-border: #e2e8f0;
+  --ui-muted: #475569;
+  --ui-text: #0f172a;
+  --ui-accent: #5b5bd6;
+  --ui-accent-foreground: #ffffff;
+}
+
+@theme {
+  --font-editorial: 'Source Serif 4', Georgia, serif;
+  --font-ui: Inter, system-ui, sans-serif;
+
+  --color-editorial-bg: var(--editorial-bg);
+  --color-editorial-text: var(--editorial-text);
+  --color-editorial-accent: var(--editorial-accent);
+  --color-editorial-muted: var(--editorial-muted);
+
+  --color-ui-bg: var(--ui-bg);
+  --color-ui-panel: var(--ui-panel);
+  --color-ui-border: var(--ui-border);
+  --color-ui-muted: var(--ui-muted);
+  --color-ui-text: var(--ui-text);
+  --color-ui-accent: var(--ui-accent);
+  --color-ui-accent-foreground: var(--ui-accent-foreground);
+
+  --max-width-article: 680px;
+
+  --radius-ui: 7px;
+
+  /* Fade-In der eingeblendeten Position (Utility: `animate-fade-in`). */
+  --animate-fade-in: fadeIn 400ms ease both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* ===========================================================================
+   Prosa-Struktur für den vom Markdown erzeugten Fließtext.
+   (Bewusst als kleiner CSS-Block: er stylt generiertes HTML, für das keine
+   className-Hooks existieren. Farbe/Größe/Font kommen bewusst NICHT von hier,
+   sondern als Tailwind-Klassen von der jeweiligen Host-Vorlage – dadurch kann
+   jedes Template (Zeitung/Blog) seine eigene Typografie vorgeben, während die
+   Absatz-/Zitat-Struktur einheitlich bleibt. `--article-accent` parametrisiert
+   Link-/Zitatfarbe pro Vorlage, fällt sonst auf den Editorial-Akzent zurück.)
+   =========================================================================== */
+@layer components {
+  .article-body > p {
+    margin: 0 0 1.4em;
+  }
+  .article-body > p:last-child {
+    margin-bottom: 0;
+  }
+  .article-body h2 {
+    font-size: 1.55rem;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    margin: 2.4rem 0 1rem;
+  }
+  .article-body a {
+    color: var(--article-accent, var(--editorial-accent));
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+  .article-body strong {
+    font-weight: 600;
+  }
+  .article-body em {
+    font-style: italic;
+  }
+  .article-body blockquote {
+    margin: 1.6rem 0;
+    padding-left: 1rem;
+    border-left: 3px solid var(--article-accent, var(--editorial-accent));
+    font-style: italic;
+    opacity: 0.85;
+  }
+}
