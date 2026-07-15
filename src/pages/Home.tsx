@@ -4,7 +4,7 @@ import { useDocumentTitle } from '../hooks/useDocumentTitle';
 const FEATURES = [
   {
     title: 'Automatische Kennzeichnung',
-    description: 'Gefärbte Passagen werden dezent im Text markiert, während du liest – kein grelles Highlighting.',
+    description: 'Gefärbte Passagen werden dezent im Text markiert, während du liest.',
   },
   {
     title: 'Positionen im Vergleich',
@@ -22,7 +22,7 @@ const EXAMPLES = [
     name: 'Die Tageschronik',
     kind: 'Nachrichtenportal',
     description:
-      'Ein Nachrichtenportal mit Meinungskommentaren. Probier Legit direkt am aktuellen Kommentar zur Homeoffice-Debatte aus.',
+      'Ein Nachrichtenportal mit einem Artikel zur IFG-Reform. Probier Legit direkt an einem Beispiel zu dieser Debatte aus.',
   },
   {
     to: '/social',
@@ -35,13 +35,13 @@ const EXAMPLES = [
     to: '/blog',
     name: 'Klartext',
     kind: 'Meinungsblog',
-    description: 'Ein unabhängiger Blog. Teste Legit an einem Beitrag über Algorithmen und Meinungsmache.',
+    description: 'Ein unabhängiger Blog. Teste Legit an einem Beitrag über die IFG-Reform.',
   },
   {
     to: '/chat',
     name: 'Chat-Dialog',
     kind: 'KI-Konversation',
-    description: 'Sieh dir an, wie Legit auch in Konversationen bias erkennt – hier ein Dialog zur Informationsfreiheit.',
+    description: 'Sieh dir an, wie Legit auch in KI-Konversationen bias erkennt. Hier ein beispielhafter Chatverlauf mit Inhalten zur Informationsfreiheit.',
   },
 ];
 
