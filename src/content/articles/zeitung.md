@@ -12,23 +12,23 @@ annotations:
     positions:
       current:
         sources:
-          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit'
+          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit - Verfassungsblog'
             url: 'https://verfassungsblog.de/vom-jedermannsrecht-zum-privileg-fur-wenige/'
           - title: 'Informationsfreiheit: Schwarz-Rot plant Frontalangriff auf Journalismus und Transparenz - netzpolitik.org'
             url: 'https://netzpolitik.org/2026/informationsfreiheit-schwarz-rot-plant-frontalangriff-auf-journalismus-und-transparenz/'
       counter:
         text: 'Die Koalition begründet die Umkehr mit der Entlastung der Verwaltung von umfangreichen und teils missbräuchlichen Anfragen sowie mit einem besonderen Schutzbedarf sensibler Bereiche wie Spionageabwehr und kritischer Infrastruktur.'
         sources:
-          - title: 'Linnemann: Zutrauen statt regulieren'
+          - title: 'Linnemann: Zutrauen statt regulieren - CDU'
             url: 'https://www.cdu.de/aktuelles/cdu-deutschlands/linnemann-zutrauen-statt-regulieren/'
-          - title: 'Streit um die geplante IFG-Reform: Warum Transparenz teurer werden könnte'
-            url: 'https://www.verbandsbuero.de/streit-um-geplante-ifg-reform-transparenz-teurer-werden-koennte/'
+          - title: 'Geplante Reform stößt auf Protest: Die Koalition darf die Informationsfreiheit nicht abschaffen - Der Tagesspiegel'
+            url: 'https://www.tagesspiegel.de/politik/geplante-reform-stosst-auf-protest-die-koalition-darf-die-informationsfreiheit-nicht-abschaffen-15834062.html'
       neutral:
         text: 'Aus Sicht der Koalition soll die Reform die Verwaltung von einer wachsenden Zahl umfangreicher Auskunftsanträge entlasten und Missbrauch vorbeugen; Kritiker:innen sehen darin dagegen eine Umkehrung des bisherigen Transparenzprinzips.'
         sources:
-          - title: 'Wenn der Staat schweigt - Trend Report'
-            url: 'https://trendreport.de/wenn-der-staat-schweigt/'
-          - title: 'Regierung plant IFG-Reform: Informationsanfragen künftig nur noch für Privatpersonen? | beck-aktuell'
+          - title: 'Regierung will Informationsgesetz canceln: Kritiker laufen Sturm - ZDFheute'
+            url: 'https://www.zdfheute.de/politik/deutschland/regierung-reform-informationsfreiheit-gesetz-kritik-100.html'
+          - title: 'Regierung plant IFG-Reform: Informationsanfragen künftig nur noch für Privatpersonen? - beck-aktuell'
             url: 'https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/informationsanfragen-privatpersonen-ifg-reform-kritik-2026-07-02'
   b2:
     direction: unbelegt
@@ -37,24 +37,24 @@ annotations:
     positions:
       current:
         sources:
-          - title: 'Koalitionsausschuss will Informationsfreiheitsgesetz (IFG) deutlich einschränken - Recht energisch'
-            url: 'https://recht-energisch.de/2026/07/03/koalitionsausschuss-will-informationsfreiheitsgesetz-ifg-deutlich-einschraenken/'
-          - title: 'Mit der Abrissbirne durch die Geburtstagstorte - LOAD e.V.'
-            url: 'https://load-ev.de/2026/07/07/informationsfreiheitsgesetz/'
+          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit - Verfassungsblog'
+            url: 'https://verfassungsblog.de/vom-jedermannsrecht-zum-privileg-fur-wenige/'
+          - title: 'Informationsfreiheit: Mehrheit verlangt mehr Transparenz von Behörden - heise online'
+            url: 'https://www.heise.de/news/Informationsfreiheit-Mehrheit-verlangt-mehr-Transparenz-von-Behoerden-11313566.html'
       counter:
         text: 'Nicht alle Beobachter:innen teilen diese Einschätzung - Teile der Koalition sehen im 20 Jahre alten Gesetz eher ein reformbedürftiges Relikt, das an einen "modernen Verwaltungsalltag" angepasst werden müsse.'
         sources:
-          - title: 'Linnemann: Zutrauen statt regulieren'
+          - title: 'Linnemann: Zutrauen statt regulieren - CDU'
             url: 'https://www.cdu.de/aktuelles/cdu-deutschlands/linnemann-zutrauen-statt-regulieren/'
-          - title: 'Änderungen des Informationsfreiheitsgesetzes: "Reformen" zum absoluten Nachteil der Bürger'
-            url: 'https://journalistenwatch.com/2026/07/07/aenderungen-des-informationsfreiheitsgesetzes-reformen-zum-absoluten-nachteil-der-buerger/'
+          - title: 'Geplante Reform stößt auf Protest: Die Koalition darf die Informationsfreiheit nicht abschaffen - Der Tagesspiegel'
+            url: 'https://www.tagesspiegel.de/politik/geplante-reform-stosst-auf-protest-die-koalition-darf-die-informationsfreiheit-nicht-abschaffen-15834062.html'
       neutral:
-        text: 'Rechtswissenschaftler:innen und Transparenz-Organisationen wie Cockpit betonen, die Voraussetzungslosigkeit sei seit 2006 das prägende Prinzip des Gesetzes; laut dem Datenbarometer der Bundesdatenschutzbeauftragten wünschen sich zudem 83 Prozent der Bürger:innen mehr statt weniger Transparenz.'
+        text: 'Laut der ersten bundesweiten Repräsentativbefragung der BfDI ("Datenbarometer") sprachen sich 83 Prozent der Befragten für mehr statt weniger proaktive Transparenz der Verwaltung aus - ein belastbarerer Beleg als die pauschale Formulierung im Text.'
         sources:
-          - title: 'IFG-Reform: Warum Transparenz zur Hürde werden könnte'
-            url: 'https://www.verbandsbuero.de/ifg-reform-warum-transparenz-zur-huerde-werden-koennte/'
-          - title: 'Streit um die geplante IFG-Reform: Warum Transparenz teurer werden könnte'
-            url: 'https://www.verbandsbuero.de/streit-um-geplante-ifg-reform-transparenz-teurer-werden-koennte/'
+          - title: 'BfDI - Datenbarometer: Informationsfreiheit (offizielle Befragungsergebnisse)'
+            url: 'https://www.bfdi.bund.de/DE/BfDI/Datenbarometer/Informationsfreiheit/Informationsfreiheit_node.html'
+          - title: '20 Jahre Informationsfreiheitsgesetz: Transparenz nicht schwächen, sondern ausbauen - netzpolitik.org'
+            url: 'https://netzpolitik.org/2026/20-jahre-informationsfreiheitsgesetz-transparenz-nicht-schwaechen-sondern-ausbauen/'
 ---
 
 Die Bundesregierung aus CDU, CSU und SPD hat im Koalitionsausschuss am 2. Juli eine weitreichende Reform des Informationsfreiheitsgesetzes (IFG) beschlossen. Kernstück der Pläne ist eine Abkehr vom bisherigen Grundprinzip des voraussetzungslosen Informationszugangs: Künftig sollen Auskunftsersuchen nur noch natürlichen Personen offenstehen, die ein berechtigtes Interesse geltend machen können und dieses nicht auf anderem Wege befriedigen können.

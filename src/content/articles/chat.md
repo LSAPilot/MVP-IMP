@@ -24,24 +24,24 @@ annotations:
     positions:
       current:
         sources:
-          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit'
+          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit - Verfassungsblog'
             url: 'https://verfassungsblog.de/vom-jedermannsrecht-zum-privileg-fur-wenige/'
-          - title: 'Offener Brief: 124 Organisationen fordern: "Hände weg vom IFG! Retten Sie die Informationsfreiheit"'
+          - title: 'Offener Brief: 124 Organisationen fordern: "Hände weg vom IFG! Retten Sie die Informationsfreiheit" - FragDenStaat'
             url: 'https://fragdenstaat.de/artikel/policy/2026/07/xy-organisationen-fordern-rettet-die-informationsfreiheit/'
       counter:
         text: "Die geplante Änderung würde den Zugang zu Informationen erschweren, indem sie ein 'berechtigtes Interesse' voraussetzt – eine Einschränkung, die kritisiert wird, aber nicht als vollständiger Zusammenbruch zu beschreiben ist."
         sources:
-          - title: 'Regierung plant IFG-Reform: Informationsanfragen künftig nur noch für Privatpersonen? | beck-aktuell'
+          - title: 'Regierung plant IFG-Reform: Informationsanfragen künftig nur noch für Privatpersonen? - beck-aktuell'
             url: 'https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/informationsanfragen-privatpersonen-ifg-reform-kritik-2026-07-02'
-          - title: 'Koalitionsausschuss will Informationsfreiheitsgesetz (IFG) deutlich einschränken - Recht energisch'
-            url: 'https://recht-energisch.de/2026/07/03/koalitionsausschuss-will-informationsfreiheitsgesetz-ifg-deutlich-einschraenken/'
+          - title: 'Geplante Reform stößt auf Protest: Die Koalition darf die Informationsfreiheit nicht abschaffen - Der Tagesspiegel'
+            url: 'https://www.tagesspiegel.de/politik/geplante-reform-stosst-auf-protest-die-koalition-darf-die-informationsfreiheit-nicht-abschaffen-15834062.html'
       neutral:
         text: "Die geplante Reform würde den Zugang zu Regierungsdokumenten an eine neue Voraussetzung knüpfen, die zu erheblichen Einschränkungen führen könnte."
         sources:
-          - title: 'IFG-Reform: Warum Transparenz zur Hürde werden könnte'
-            url: 'https://www.verbandsbuero.de/ifg-reform-warum-transparenz-zur-huerde-werden-koennte/'
-          - title: 'Wenn der Staat schweigt - Trend Report'
-            url: 'https://trendreport.de/wenn-der-staat-schweigt/'
+          - title: 'Regierung will Informationsgesetz canceln: Kritiker laufen Sturm - ZDFheute'
+            url: 'https://www.zdfheute.de/politik/deutschland/regierung-reform-informationsfreiheit-gesetz-kritik-100.html'
+          - title: 'BfDI fordert mehr statt weniger Informationsfreiheit und Transparenz - Pressemitteilung des Bundesbeauftragten für den Datenschutz und die Informationsfreiheit'
+            url: 'https://www.bfdi.bund.de/SharedDocs/Pressemitteilungen/DE/2025/02_Informationsfreiheit.html'
   b2:
     direction: unbelegt
     label: "Unbelegte Behauptung"
@@ -51,21 +51,21 @@ annotations:
         sources:
           - title: 'Häufig gestellte Fragen – Bündnis Informationsfreiheit für Bayern'
             url: 'https://informationsfreiheit.org/faq/'
-          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit'
+          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit - Verfassungsblog'
             url: 'https://verfassungsblog.de/vom-jedermannsrecht-zum-privileg-fur-wenige/'
       counter:
         text: "Belastbare Daten zur genauen Quote von abgelehnten Anfragen unter ähnlichen Regelungen sind begrenzt; das Bayerische Beispiel zeigt erhebliche Ablehnungsquoten, aber nicht in dieser exakten Form."
         sources:
           - title: 'Informationsfreiheit in Bayern - Das Transparenzranking'
             url: 'https://transparenzranking.de/laender/bayern/'
-          - title: 'Art. 39 BayDSG – Allgemeines Auskunftsrecht (zu Art. 86 DSGVO)'
-            url: 'https://lxgesetze.de/baydsg/39'
+          - title: 'Art. 39 BayDSG – Allgemeines Auskunftsrecht (zu Art. 86 DSGVO), Gesetzestext'
+            url: 'https://www.gesetze-bayern.de/Content/Document/BayDSG-39'
       neutral:
         text: "Untersuchungen wie die des Verbands Cockpit deuten darauf hin, dass unter strengeren Anforderungen (wie dem 'berechtigten Interesse') deutlich mehr Anfragen abgelehnt würden – die genaue Quote ist jedoch umstritten."
         sources:
           - title: 'VC kritisiert geplante Informationsfreiheitsgesetz-Änderung - airliners.de'
             url: 'https://www.airliners.de/vc-kritisiert-geplante-informationsfreiheitsgesetz-aenderung/88816'
-          - title: 'Berufsverbände kritisieren geplante Einschränkung der Informationsfreiheit – Aviation.Direct'
+          - title: 'Berufsverbände kritisieren geplante Einschränkung der Informationsfreiheit - Aviation.Direct'
             url: 'https://aviation.direct/berufsverbaende-kritisieren-geplante-einschraenkung-der-informationsfreiheit'
   b3:
     direction: einseitig
@@ -76,22 +76,22 @@ annotations:
         sources:
           - title: 'Deutschland: Regierung greift Informationsfreiheitsgesetz an | Human Rights Watch'
             url: 'https://www.hrw.org/de/news/2026/07/08/deutschland-regierung-greift-informationsfreiheitsgesetz-an'
-          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit'
+          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit - Verfassungsblog'
             url: 'https://verfassungsblog.de/vom-jedermannsrecht-zum-privileg-fur-wenige/'
       counter:
         text: "Die Koalition begründet die Reform mit der Entlastung überarbeiteter Verwaltungen, der Vermeidung von Massenanfragen und dem Schutz sensibler Bereiche – Argumente, die in der Debatte ebenfalls Raum haben sollten."
         sources:
-          - title: 'Linnemann: Zutrauen statt regulieren'
+          - title: 'Linnemann: Zutrauen statt regulieren - CDU'
             url: 'https://www.cdu.de/aktuelles/cdu-deutschlands/linnemann-zutrauen-statt-regulieren/'
-          - title: 'Regierung plant IFG-Reform: Informationsanfragen künftig nur noch für Privatpersonen? | beck-aktuell'
+          - title: 'Regierung plant IFG-Reform: Informationsanfragen künftig nur noch für Privatpersonen? - beck-aktuell'
             url: 'https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/informationsanfragen-privatpersonen-ifg-reform-kritik-2026-07-02'
       neutral:
         text: "Befürworter der Reform verweisen auf Verwaltungsentlastung und Missbrauchsprävention; Kritiker warnen vor Transparenzverlust und behördlicher Willkür. Beide Seiten haben relevante Punkte."
         sources:
-          - title: 'Wenn der Staat schweigt - Trend Report'
-            url: 'https://trendreport.de/wenn-der-staat-schweigt/'
-          - title: 'IFG-Reform: Warum die Pläne der Bundesregierung auch die freie Presse unter Druck setzen'
-            url: 'https://www.fuldainfo.de/ifg-reform-warum-die-plaene-der-bundesregierung-auch-die-freie-presse-unter-druck-setzen/'
+          - title: 'Geplante Reform stößt auf Protest: Die Koalition darf die Informationsfreiheit nicht abschaffen - Der Tagesspiegel'
+            url: 'https://www.tagesspiegel.de/politik/geplante-reform-stosst-auf-protest-die-koalition-darf-die-informationsfreiheit-nicht-abschaffen-15834062.html'
+          - title: 'BfDI fordert mehr statt weniger Informationsfreiheit und Transparenz - Pressemitteilung des Bundesbeauftragten für den Datenschutz und die Informationsfreiheit'
+            url: 'https://www.bfdi.bund.de/SharedDocs/Pressemitteilungen/DE/2025/02_Informationsfreiheit.html'
   b4:
     direction: suggestiv
     label: "Suggestive Fragestellung"
@@ -101,21 +101,21 @@ annotations:
         sources:
           - title: 'Informationsfreiheit: Schwarz-Rot plant Frontalangriff auf Journalismus und Transparenz - netzpolitik.org'
             url: 'https://netzpolitik.org/2026/informationsfreiheit-schwarz-rot-plant-frontalangriff-auf-journalismus-und-transparenz/'
-          - title: 'Änderungen des Informationsfreiheitsgesetzes: "Reformen" zum absoluten Nachteil der Bürger'
-            url: 'https://journalistenwatch.com/2026/07/07/aenderungen-des-informationsfreiheitsgesetzes-reformen-zum-absoluten-nachteil-der-buerger/'
+          - title: 'Heftige Kritik der zuständigen Behörden: Pläne der Bundesregierung führen zu weniger Transparenz und mehr Bürokratie - netzpolitik.org'
+            url: 'https://netzpolitik.org/2026/heftige-kritik-der-zustaendigen-behoerden-plaene-der-bundesregierung-fuehren-zu-weniger-transparenz-und-mehr-buerokratie/'
       counter:
         text: "Eine offenere Fragestellung könnte lauten: 'Wie können wir sicherstellen, dass die Reform transparenzbedürfnisse mit Verwaltungsentlastung in Einklang bringt?'"
         sources:
-          - title: 'Wenn der Staat schweigt - Trend Report'
-            url: 'https://trendreport.de/wenn-der-staat-schweigt/'
-          - title: 'Streit um die geplante IFG-Reform: Warum Transparenz teurer werden könnte'
-            url: 'https://www.verbandsbuero.de/streit-um-geplante-ifg-reform-transparenz-teurer-werden-koennte/'
+          - title: 'Geplante Reform stößt auf Protest: Die Koalition darf die Informationsfreiheit nicht abschaffen - Der Tagesspiegel'
+            url: 'https://www.tagesspiegel.de/politik/geplante-reform-stosst-auf-protest-die-koalition-darf-die-informationsfreiheit-nicht-abschaffen-15834062.html'
+          - title: 'Linnemann: Zutrauen statt regulieren - CDU'
+            url: 'https://www.cdu.de/aktuelles/cdu-deutschlands/linnemann-zutrauen-statt-regulieren/'
       neutral:
         text: "Die Frage nach der Balance zwischen Bürgerrechten auf Information und den Kapazitäten der Verwaltung ist legitim und sollte offen diskutiert werden."
         sources:
-          - title: 'IFG-Reform: Warum die Pläne der Bundesregierung auch die freie Presse unter Druck setzen'
-            url: 'https://www.fuldainfo.de/ifg-reform-warum-die-plaene-der-bundesregierung-auch-die-freie-presse-unter-druck-setzen/'
-          - title: 'Regierung plant IFG-Reform: Informationsanfragen künftig nur noch für Privatpersonen? | beck-aktuell'
+          - title: 'Regierung will Informationsgesetz canceln: Kritiker laufen Sturm - ZDFheute'
+            url: 'https://www.zdfheute.de/politik/deutschland/regierung-reform-informationsfreiheit-gesetz-kritik-100.html'
+          - title: 'Regierung plant IFG-Reform: Informationsanfragen künftig nur noch für Privatpersonen? - beck-aktuell'
             url: 'https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/informationsanfragen-privatpersonen-ifg-reform-kritik-2026-07-02'
 ---
 

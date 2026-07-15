@@ -12,24 +12,24 @@ annotations:
     positions:
       current:
         sources:
-          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit'
+          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit - Verfassungsblog'
             url: 'https://verfassungsblog.de/vom-jedermannsrecht-zum-privileg-fur-wenige/'
-          - title: 'Die IFG-Reform: Ein massiver Angriff auf die Pressefreiheit'
-            url: 'https://www.seemoz.de/die-ifg-reform-ein-massiver-angriff-auf-die-pressefreiheit/'
+          - title: 'Beschluss des Koalitionsausschusses: SPD und Union planen Abschaffung des IFG - FragDenStaat'
+            url: 'https://fragdenstaat.de/artikel/policy/2026/07/spd-und-union-planen-abschaffung-des-ifg/'
       counter:
         text: 'Ein vollständiges Frageverbot ist nicht vorgesehen: Wer ein berechtigtes Interesse geltend machen kann, soll weiterhin Auskunft erhalten - die Hürde wird höher, aber nicht auf null gesetzt.'
         sources:
-          - title: 'Regierung plant IFG-Reform: Informationsanfragen künftig nur noch für Privatpersonen? | beck-aktuell'
+          - title: 'Regierung plant IFG-Reform: Informationsanfragen künftig nur noch für Privatpersonen? - beck-aktuell'
             url: 'https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/informationsanfragen-privatpersonen-ifg-reform-kritik-2026-07-02'
-          - title: 'Koalitionsausschuss will Informationsfreiheitsgesetz (IFG) deutlich einschränken - Recht energisch'
-            url: 'https://recht-energisch.de/2026/07/03/koalitionsausschuss-will-informationsfreiheitsgesetz-ifg-deutlich-einschraenken/'
+          - title: 'Geplante Reform stößt auf Protest: Die Koalition darf die Informationsfreiheit nicht abschaffen - Der Tagesspiegel'
+            url: 'https://www.tagesspiegel.de/politik/geplante-reform-stosst-auf-protest-die-koalition-darf-die-informationsfreiheit-nicht-abschaffen-15834062.html'
       neutral:
         text: 'Die Reform würde den Zugang zu amtlichen Informationen nicht generell verbieten, aber an die neue Voraussetzung eines berechtigten Interesses knüpfen und damit erheblich erschweren.'
         sources:
-          - title: 'IFG-Reform: Warum Transparenz zur Hürde werden könnte'
-            url: 'https://www.verbandsbuero.de/ifg-reform-warum-transparenz-zur-huerde-werden-koennte/'
-          - title: 'Streit um die geplante IFG-Reform: Warum Transparenz teurer werden könnte'
-            url: 'https://www.verbandsbuero.de/streit-um-geplante-ifg-reform-transparenz-teurer-werden-koennte/'
+          - title: 'Regierung will Informationsgesetz canceln: Kritiker laufen Sturm - ZDFheute'
+            url: 'https://www.zdfheute.de/politik/deutschland/regierung-reform-informationsfreiheit-gesetz-kritik-100.html'
+          - title: 'BfDI fordert mehr statt weniger Informationsfreiheit und Transparenz - Pressemitteilung des Bundesbeauftragten für den Datenschutz und die Informationsfreiheit'
+            url: 'https://www.bfdi.bund.de/SharedDocs/Pressemitteilungen/DE/2025/02_Informationsfreiheit.html'
   b2:
     direction: suggestiv
     label: 'Suggestive Formulierung'
@@ -37,24 +37,24 @@ annotations:
     positions:
       current:
         sources:
-          - title: 'Perfide Aushöhlung des Informationsfreiheitsgesetzes durch die Hintertür: Die Strippen zog ausgerechnet Jens Spahn'
-            url: 'https://journalistenwatch.com/2026/07/04/perfide-aushoehlung-des-informationsfreiheitsgesetzes-durch-die-hintertuer-die-strippen-zog-ausgerechnet-jens-spahn/'
-          - title: 'Änderungen des Informationsfreiheitsgesetzes: "Reformen" zum absoluten Nachteil der Bürger'
-            url: 'https://journalistenwatch.com/2026/07/07/aenderungen-des-informationsfreiheitsgesetzes-reformen-zum-absoluten-nachteil-der-buerger/'
+          - title: 'Beschluss des Koalitionsausschusses: SPD und Union planen Abschaffung des IFG - FragDenStaat'
+            url: 'https://fragdenstaat.de/artikel/policy/2026/07/spd-und-union-planen-abschaffung-des-ifg/'
+          - title: 'Informationsfreiheit: Schwarz-Rot plant Frontalangriff auf Journalismus und Transparenz - netzpolitik.org'
+            url: 'https://netzpolitik.org/2026/informationsfreiheit-schwarz-rot-plant-frontalangriff-auf-journalismus-und-transparenz/'
       counter:
         text: 'Beratungen im Koalitionsausschuss finden routinemäßig nicht-öffentlich statt - dies ist für dieses Gremium seit jeher üblich und für sich genommen kein Beleg für eine gezielte Verschleierungsabsicht.'
         sources:
-          - title: 'Koalitionsausschuss will Informationsfreiheitsgesetz (IFG) deutlich einschränken - Recht energisch'
-            url: 'https://recht-energisch.de/2026/07/03/koalitionsausschuss-will-informationsfreiheitsgesetz-ifg-deutlich-einschraenken/'
-          - title: 'Linnemann: Zutrauen statt regulieren'
+          - title: 'Linnemann: Zutrauen statt regulieren - CDU'
             url: 'https://www.cdu.de/aktuelles/cdu-deutschlands/linnemann-zutrauen-statt-regulieren/'
+          - title: 'Regierung plant IFG-Reform: Informationsanfragen künftig nur noch für Privatpersonen? - beck-aktuell'
+            url: 'https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/informationsanfragen-privatpersonen-ifg-reform-kritik-2026-07-02'
       neutral:
         text: 'Am 2. Juli beschloss der aus Spitzenvertretern von CDU, CSU und SPD bestehende Koalitionsausschuss - ein nicht-öffentlich tagendes Gremium - weitreichende Änderungen am IFG.'
         sources:
-          - title: 'Regierung will Informationsgesetz canceln: Kritiker laufen Sturm'
+          - title: 'Regierung will Informationsgesetz canceln: Kritiker laufen Sturm - ZDFheute'
             url: 'https://www.zdfheute.de/politik/deutschland/regierung-reform-informationsfreiheit-gesetz-kritik-100.html'
-          - title: 'Beschluss des Koalitionsausschusses: SPD und Union planen Abschaffung des IFG'
-            url: 'https://fragdenstaat.de/artikel/policy/2026/07/spd-und-union-planen-abschaffung-des-ifg/'
+          - title: 'Geplante Reform stößt auf Protest: Die Koalition darf die Informationsfreiheit nicht abschaffen - Der Tagesspiegel'
+            url: 'https://www.tagesspiegel.de/politik/geplante-reform-stosst-auf-protest-die-koalition-darf-die-informationsfreiheit-nicht-abschaffen-15834062.html'
   b3:
     direction: suggestiv
     label: 'Suggestive Wortwahl'
@@ -62,24 +62,24 @@ annotations:
     positions:
       current:
         sources:
-          - title: 'Änderungen des Informationsfreiheitsgesetzes: "Reformen" zum absoluten Nachteil der Bürger'
-            url: 'https://journalistenwatch.com/2026/07/07/aenderungen-des-informationsfreiheitsgesetzes-reformen-zum-absoluten-nachteil-der-buerger/'
-          - title: 'Die IFG-Reform: Ein massiver Angriff auf die Pressefreiheit'
-            url: 'https://www.seemoz.de/die-ifg-reform-ein-massiver-angriff-auf-die-pressefreiheit/'
+          - title: 'Informationsfreiheit: Schwarz-Rot plant Frontalangriff auf Journalismus und Transparenz - netzpolitik.org'
+            url: 'https://netzpolitik.org/2026/informationsfreiheit-schwarz-rot-plant-frontalangriff-auf-journalismus-und-transparenz/'
+          - title: 'Beschluss des Koalitionsausschusses: SPD und Union planen Abschaffung des IFG - FragDenStaat'
+            url: 'https://fragdenstaat.de/artikel/policy/2026/07/spd-und-union-planen-abschaffung-des-ifg/'
       counter:
         text: 'Die Regierung nennt als Motive für das Kriterium "berechtigtes Interesse" die Entlastung der Verwaltung von umfangreichen Anfragen und die Vermeidung von Missbrauch - Ziele, die offen kommuniziert wurden.'
         sources:
-          - title: 'Wenn der Staat schweigt - Trend Report'
-            url: 'https://trendreport.de/wenn-der-staat-schweigt/'
-          - title: 'Linnemann: Zutrauen statt regulieren'
+          - title: 'Linnemann: Zutrauen statt regulieren - CDU'
             url: 'https://www.cdu.de/aktuelles/cdu-deutschlands/linnemann-zutrauen-statt-regulieren/'
+          - title: 'Geplante Reform stößt auf Protest: Die Koalition darf die Informationsfreiheit nicht abschaffen - Der Tagesspiegel'
+            url: 'https://www.tagesspiegel.de/politik/geplante-reform-stosst-auf-protest-die-koalition-darf-die-informationsfreiheit-nicht-abschaffen-15834062.html'
       neutral:
         text: 'Die Bundesregierung begründet die geplante Einführung eines berechtigten Interesses mit Verwaltungsentlastung und Missbrauchsvermeidung, hat den Begriff selbst aber bislang nicht näher konkretisiert.'
         sources:
-          - title: 'IFG-Reform: Warum die Pläne der Bundesregierung auch die freie Presse unter Druck setzen'
-            url: 'https://www.fuldainfo.de/ifg-reform-warum-die-plaene-der-bundesregierung-auch-die-freie-presse-unter-druck-setzen/'
-          - title: 'Streit um die geplante IFG-Reform: Warum Transparenz teurer werden könnte'
-            url: 'https://www.verbandsbuero.de/streit-um-geplante-ifg-reform-transparenz-teurer-werden-koennte/'
+          - title: 'Regierung plant IFG-Reform: Informationsanfragen künftig nur noch für Privatpersonen? - beck-aktuell'
+            url: 'https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/informationsanfragen-privatpersonen-ifg-reform-kritik-2026-07-02'
+          - title: 'BfDI fordert mehr statt weniger Informationsfreiheit und Transparenz - Pressemitteilung des Bundesbeauftragten für den Datenschutz und die Informationsfreiheit'
+            url: 'https://www.bfdi.bund.de/SharedDocs/Pressemitteilungen/DE/2025/02_Informationsfreiheit.html'
   b4:
     direction: unbelegt
     label: 'Unbelegte Behauptung'
@@ -87,17 +87,17 @@ annotations:
     positions:
       current:
         sources:
-          - title: 'Änderungen des Informationsfreiheitsgesetzes: "Reformen" zum absoluten Nachteil der Bürger'
-            url: 'https://journalistenwatch.com/2026/07/07/aenderungen-des-informationsfreiheitsgesetzes-reformen-zum-absoluten-nachteil-der-buerger/'
-          - title: 'Perfide Aushöhlung des Informationsfreiheitsgesetzes durch die Hintertür: Die Strippen zog ausgerechnet Jens Spahn'
-            url: 'https://journalistenwatch.com/2026/07/04/perfide-aushoehlung-des-informationsfreiheitsgesetzes-durch-die-hintertuer-die-strippen-zog-ausgerechnet-jens-spahn/'
-      counter:
-        text: 'Konkret benannte Kritiker wie der Verband Cockpit und mehrere ehemalige Datenschutzbeauftragte verweisen zur Untermauerung auf die Erfahrung mit dem bayerischen Auskunftsrecht, wo ein vergleichbares Kriterium in der Praxis häufig zur Ablehnung von Anfragen führt.'
-        sources:
-          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit'
+          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit - Verfassungsblog'
             url: 'https://verfassungsblog.de/vom-jedermannsrecht-zum-privileg-fur-wenige/'
           - title: 'Heftige Kritik der zuständigen Behörden: Pläne der Bundesregierung führen zu weniger Transparenz und mehr Bürokratie - netzpolitik.org'
             url: 'https://netzpolitik.org/2026/heftige-kritik-der-zustaendigen-behoerden-plaene-der-bundesregierung-fuehren-zu-weniger-transparenz-und-mehr-buerokratie/'
+      counter:
+        text: 'Konkret benannte Kritiker wie mehrere ehemalige Datenschutzbeauftragte verweisen zur Untermauerung auf die Erfahrung mit dem bayerischen Auskunftsrecht, wo ein vergleichbares Kriterium in der Praxis häufig zur Ablehnung von Anfragen führt.'
+        sources:
+          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit - Verfassungsblog'
+            url: 'https://verfassungsblog.de/vom-jedermannsrecht-zum-privileg-fur-wenige/'
+          - title: 'Deutschland: Regierung greift Informationsfreiheitsgesetz an | Human Rights Watch'
+            url: 'https://www.hrw.org/de/news/2026/07/08/deutschland-regierung-greift-informationsfreiheitsgesetz-an'
       neutral:
         text: 'Mehrere Organisationen und Fachleute - darunter die Bundesdatenschutzbeauftragte, zwei ehemalige BfDIs und Human Rights Watch - warnen, ein unbestimmter Begriff wie "berechtigtes Interesse" könnte Behörden einen größeren Ermessensspielraum bei Ablehnungen einräumen.'
         sources:
@@ -112,24 +112,24 @@ annotations:
     positions:
       current:
         sources:
-          - title: 'Beschluss des Koalitionsausschusses: SPD und Union planen Abschaffung des IFG'
+          - title: 'Beschluss des Koalitionsausschusses: SPD und Union planen Abschaffung des IFG - FragDenStaat'
             url: 'https://fragdenstaat.de/artikel/policy/2026/07/spd-und-union-planen-abschaffung-des-ifg/'
           - title: 'Informationsfreiheit: Schwarz-Rot plant Frontalangriff auf Journalismus und Transparenz - netzpolitik.org'
             url: 'https://netzpolitik.org/2026/informationsfreiheit-schwarz-rot-plant-frontalangriff-auf-journalismus-und-transparenz/'
       counter:
         text: 'Die Koalition begründet die Reform mit dem Ziel, die Verwaltung von aufwendigen Massenanfragen zu entlasten und Missbrauch des Auskunftsrechts zu verhindern - ein Aspekt, der in der Berichterstattung ebenfalls Raum finden sollte.'
         sources:
-          - title: 'Wenn der Staat schweigt - Trend Report'
-            url: 'https://trendreport.de/wenn-der-staat-schweigt/'
-          - title: 'Linnemann: Zutrauen statt regulieren'
+          - title: 'Linnemann: Zutrauen statt regulieren - CDU'
             url: 'https://www.cdu.de/aktuelles/cdu-deutschlands/linnemann-zutrauen-statt-regulieren/'
+          - title: 'Geplante Reform stößt auf Protest: Die Koalition darf die Informationsfreiheit nicht abschaffen - Der Tagesspiegel'
+            url: 'https://www.tagesspiegel.de/politik/geplante-reform-stosst-auf-protest-die-koalition-darf-die-informationsfreiheit-nicht-abschaffen-15834062.html'
       neutral:
         text: 'Kritiker:innen wie FragDenStaat, Human Rights Watch und die Bundesdatenschutzbeauftragte lehnen die Pläne scharf ab; die Koalition selbst verweist demgegenüber auf Verwaltungsentlastung und Missbrauchsvermeidung als Reformziele.'
         sources:
-          - title: 'IFG-Reform: Warum die Pläne der Bundesregierung auch die freie Presse unter Druck setzen'
-            url: 'https://www.fuldainfo.de/ifg-reform-warum-die-plaene-der-bundesregierung-auch-die-freie-presse-unter-druck-setzen/'
-          - title: 'Streit um die geplante IFG-Reform: Warum Transparenz teurer werden könnte'
-            url: 'https://www.verbandsbuero.de/streit-um-geplante-ifg-reform-transparenz-teurer-werden-koennte/'
+          - title: 'Regierung plant IFG-Reform: Informationsanfragen künftig nur noch für Privatpersonen? - beck-aktuell'
+            url: 'https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/informationsanfragen-privatpersonen-ifg-reform-kritik-2026-07-02'
+          - title: 'Regierung will Informationsgesetz canceln: Kritiker laufen Sturm - ZDFheute'
+            url: 'https://www.zdfheute.de/politik/deutschland/regierung-reform-informationsfreiheit-gesetz-kritik-100.html'
   b6:
     direction: suggestiv
     label: 'Suggestive Andeutung'
@@ -137,21 +137,21 @@ annotations:
     positions:
       current:
         sources:
-          - title: 'Perfide Aushöhlung des Informationsfreiheitsgesetzes durch die Hintertür: Die Strippen zog ausgerechnet Jens Spahn'
-            url: 'https://journalistenwatch.com/2026/07/04/perfide-aushoehlung-des-informationsfreiheitsgesetzes-durch-die-hintertuer-die-strippen-zog-ausgerechnet-jens-spahn/'
-          - title: 'Die IFG-Reform: Ein massiver Angriff auf die Pressefreiheit'
-            url: 'https://www.seemoz.de/die-ifg-reform-ein-massiver-angriff-auf-die-pressefreiheit/'
+          - title: 'Beschluss des Koalitionsausschusses: SPD und Union planen Abschaffung des IFG - FragDenStaat'
+            url: 'https://fragdenstaat.de/artikel/policy/2026/07/spd-und-union-planen-abschaffung-des-ifg/'
+          - title: 'Staatliche Transparenz: Angriff auf Informationsfreiheit sorgt weiter für heftige Kritik - netzpolitik.org'
+            url: 'https://netzpolitik.org/2026/staatliche-transparenz-angriff-auf-informationsfreiheit-sorgt-weiter-fuer-heftige-kritik/'
       counter:
         text: 'CDU-Generalsekretär Carsten Linnemann begründete die Reform öffentlich mit der Stärkung der Wettbewerbsfähigkeit und der Anpassung eines 20 Jahre alten Gesetzes an den "modernen Verwaltungsalltag" - ohne Bezug auf einzelne Personen.'
         sources:
-          - title: 'Änderungen des Informationsfreiheitsgesetzes: "Reformen" zum absoluten Nachteil der Bürger'
-            url: 'https://journalistenwatch.com/2026/07/07/aenderungen-des-informationsfreiheitsgesetzes-reformen-zum-absoluten-nachteil-der-buerger/'
-          - title: 'Linnemann: Zutrauen statt regulieren'
+          - title: 'Linnemann: Zutrauen statt regulieren - CDU'
             url: 'https://www.cdu.de/aktuelles/cdu-deutschlands/linnemann-zutrauen-statt-regulieren/'
+          - title: 'Geplante Reform stößt auf Protest: Die Koalition darf die Informationsfreiheit nicht abschaffen - Der Tagesspiegel'
+            url: 'https://www.tagesspiegel.de/politik/geplante-reform-stosst-auf-protest-die-koalition-darf-die-informationsfreiheit-nicht-abschaffen-15834062.html'
       neutral:
         text: 'Zu den Mitgliedern des Koalitionsausschusses zählt auch CDU-Politiker Jens Spahn, dessen frühere Amtsführung mehrfach Gegenstand von IFG-gestützten Presserecherchen war; ein direkter Einfluss auf die Reformpläne ist nicht belegt.'
         sources:
-          - title: 'Beschluss des Koalitionsausschusses: SPD und Union planen Abschaffung des IFG'
+          - title: 'Beschluss des Koalitionsausschusses: SPD und Union planen Abschaffung des IFG - FragDenStaat'
             url: 'https://fragdenstaat.de/artikel/policy/2026/07/spd-und-union-planen-abschaffung-des-ifg/'
           - title: 'Staatliche Transparenz: Angriff auf Informationsfreiheit sorgt weiter für heftige Kritik - netzpolitik.org'
             url: 'https://netzpolitik.org/2026/staatliche-transparenz-angriff-auf-informationsfreiheit-sorgt-weiter-fuer-heftige-kritik/'
@@ -162,24 +162,24 @@ annotations:
     positions:
       current:
         sources:
-          - title: 'Regierung will Informationsgesetz canceln: Kritiker laufen Sturm'
+          - title: 'Regierung will Informationsgesetz canceln: Kritiker laufen Sturm - ZDFheute'
             url: 'https://www.zdfheute.de/politik/deutschland/regierung-reform-informationsfreiheit-gesetz-kritik-100.html'
           - title: 'Staatliche Transparenz: Angriff auf Informationsfreiheit sorgt weiter für heftige Kritik - netzpolitik.org'
             url: 'https://netzpolitik.org/2026/staatliche-transparenz-angriff-auf-informationsfreiheit-sorgt-weiter-fuer-heftige-kritik/'
       counter:
-        text: 'Konkret dokumentiert sind etwa die Aufdeckung der Maskenaffäre um den früheren Gesundheitsminister Jens Spahn sowie der Rücktritt der SPD-Ministerin Franziska Giffey und Karriereeinbußen von CDU-Politiker Philipp Amthor infolge von IFG-gestützten Recherchen - konkrete Beispiele, die sich statt der pauschalen Formulierung hätten nennen lassen.'
+        text: 'Konkret dokumentiert sind etwa die Aufdeckung der Maskenaffäre um den früheren Gesundheitsminister Jens Spahn sowie Recherchen zu Wirtschaftsministerin Katherina Reiche, die erst durch IFG-Anfragen möglich wurden - konkrete Beispiele, die sich statt der pauschalen Formulierung hätten nennen lassen.'
         sources:
-          - title: 'Die IFG-Reform: Ein massiver Angriff auf die Pressefreiheit'
-            url: 'https://www.seemoz.de/die-ifg-reform-ein-massiver-angriff-auf-die-pressefreiheit/'
-          - title: 'Änderungen des Informationsfreiheitsgesetzes: "Reformen" zum absoluten Nachteil der Bürger'
-            url: 'https://journalistenwatch.com/2026/07/07/aenderungen-des-informationsfreiheitsgesetzes-reformen-zum-absoluten-nachteil-der-buerger/'
+          - title: 'Beschluss des Koalitionsausschusses: SPD und Union planen Abschaffung des IFG - FragDenStaat'
+            url: 'https://fragdenstaat.de/artikel/policy/2026/07/spd-und-union-planen-abschaffung-des-ifg/'
+          - title: 'Staatliche Transparenz: Angriff auf Informationsfreiheit sorgt weiter für heftige Kritik - netzpolitik.org'
+            url: 'https://netzpolitik.org/2026/staatliche-transparenz-angriff-auf-informationsfreiheit-sorgt-weiter-fuer-heftige-kritik/'
       neutral:
-        text: 'Nach Einschätzung von Medienverbänden wie dem DJV hat das IFG in der Vergangenheit zur Aufdeckung mehrerer Skandale beigetragen, etwa im Zusammenhang mit der Maskenaffäre oder dem Rücktritt einer Bundesministerin; eine vollständige Liste aller Fälle nennt der Artikel jedoch nicht.'
+        text: 'Nach Angaben mehrerer großer Medien hat das IFG in der Vergangenheit zur Aufdeckung von Skandalen beigetragen, etwa im Zusammenhang mit der Maskenaffäre; der Tagesspiegel berichtet zudem, dass im vergangenen Jahr rund die Hälfte der knapp 19.000 IFG-Anträge an Bundesbehörden zumindest teilweise erfolgreich war.'
         sources:
-          - title: 'Regierung will Informationsgesetz canceln: Kritiker laufen Sturm'
+          - title: 'Regierung will Informationsgesetz canceln: Kritiker laufen Sturm - ZDFheute'
             url: 'https://www.zdfheute.de/politik/deutschland/regierung-reform-informationsfreiheit-gesetz-kritik-100.html'
-          - title: 'Die IFG-Reform: Ein massiver Angriff auf die Pressefreiheit'
-            url: 'https://www.seemoz.de/die-ifg-reform-ein-massiver-angriff-auf-die-pressefreiheit/'
+          - title: 'Geplante Reform stößt auf Protest: Die Koalition darf die Informationsfreiheit nicht abschaffen - Der Tagesspiegel'
+            url: 'https://www.tagesspiegel.de/politik/geplante-reform-stosst-auf-protest-die-koalition-darf-die-informationsfreiheit-nicht-abschaffen-15834062.html'
 ---
 
 [Es ist der Albtraum jedes ehrlichen Steuerzahlers: Sie wollen wissen, was mit Ihrem Geld passiert – und dürfen bald nicht mal mehr fragen!]{bias:b1}
