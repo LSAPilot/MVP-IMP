@@ -1,5 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { Tooltip } from '@base-ui/react/tooltip';
+import { Analytics } from '@vercel/analytics/react';
 import { PluginProvider } from './components/plugin/PluginProvider';
 import Home from './pages/Home';
 import NewspaperPage from './pages/NewspaperPage';
@@ -20,6 +21,7 @@ export default function App() {
               <Route path="/chat" element={<ChatPage />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
+            <Analytics />
           </BrowserRouter>
         </Tooltip.Provider>
       </PluginProvider>

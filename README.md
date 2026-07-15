@@ -138,9 +138,9 @@ jetzt Client-seitiges Routing (React Router) – deshalb liegt eine minimale
 
 ## TODO 
 
-- Text von der Indexseite anpassen
+- Text von der Indexseite anpassen (/)
 - Analytics einbauen
-- Quellen herausarbeiten für den Chat
+- Quellen herausarbeiten für den Chat (/)
 - Weniger Anzeigen bei Social Seite anpassen (evt komplett rausnehem)
 - Qualität der Quellen sicherstellen
 - Redditpost erstellen in r/de und r/Studium 
