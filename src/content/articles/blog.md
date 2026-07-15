@@ -92,12 +92,12 @@ annotations:
           - title: 'Heftige Kritik der zuständigen Behörden: Pläne der Bundesregierung führen zu weniger Transparenz und mehr Bürokratie - netzpolitik.org'
             url: 'https://netzpolitik.org/2026/heftige-kritik-der-zustaendigen-behoerden-plaene-der-bundesregierung-fuehren-zu-weniger-transparenz-und-mehr-buerokratie/'
       counter:
-        text: 'Konkret benannte Kritiker wie mehrere ehemalige Datenschutzbeauftragte verweisen zur Untermauerung auf die Erfahrung mit dem bayerischen Auskunftsrecht, wo ein vergleichbares Kriterium in der Praxis häufig zur Ablehnung von Anfragen führt.'
+        text: 'Ein "berechtigtes Interesse" ist im deutschen Verwaltungsrecht ein unbestimmter Rechtsbegriff, der nach etablierter Rechtsprechung grundsätzlich der vollen gerichtlichen Kontrolle unterliegt - anders als eine echte Ermessensentscheidung könnten ablehnende Bescheide also in vollem Umfang gerichtlich überprüft werden. Dass die vage Formulierung Behörden automatisch mehr Ablehnungsspielraum verschafft, ist damit keineswegs so eindeutig, wie die zitierte Vermutung nahelegt.'
         sources:
-          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit - Verfassungsblog'
-            url: 'https://verfassungsblog.de/vom-jedermannsrecht-zum-privileg-fur-wenige/'
-          - title: 'Deutschland: Regierung greift Informationsfreiheitsgesetz an | Human Rights Watch'
-            url: 'https://www.hrw.org/de/news/2026/07/08/deutschland-regierung-greift-informationsfreiheitsgesetz-an'
+          - title: 'Beurteilungsspielraum (Abgrenzung zum unbestimmten Rechtsbegriff) - Wikipedia'
+            url: 'https://de.wikipedia.org/wiki/Beurteilungsspielraum'
+          - title: 'Unbestimmter Rechtsbegriff: Definition, Begriff und Erklärung - JuraForum.de'
+            url: 'https://www.juraforum.de/lexikon/unbestimmter-rechtsbegriff'
       neutral:
         text: 'Mehrere Organisationen und Fachleute - darunter die Bundesdatenschutzbeauftragte, zwei ehemalige BfDIs und Human Rights Watch - warnen, ein unbestimmter Begriff wie "berechtigtes Interesse" könnte Behörden einen größeren Ermessensspielraum bei Ablehnungen einräumen.'
         sources:
@@ -167,12 +167,12 @@ annotations:
           - title: 'Staatliche Transparenz: Angriff auf Informationsfreiheit sorgt weiter für heftige Kritik - netzpolitik.org'
             url: 'https://netzpolitik.org/2026/staatliche-transparenz-angriff-auf-informationsfreiheit-sorgt-weiter-fuer-heftige-kritik/'
       counter:
-        text: 'Konkret dokumentiert sind etwa die Aufdeckung der Maskenaffäre um den früheren Gesundheitsminister Jens Spahn sowie Recherchen zu Wirtschaftsministerin Katherina Reiche, die erst durch IFG-Anfragen möglich wurden - konkrete Beispiele, die sich statt der pauschalen Formulierung hätten nennen lassen.'
+        text: 'Einige der größten Wirtschaftsskandale der vergangenen Jahre wurden gerade nicht über IFG-Anfragen aufgedeckt, sondern durch Whistleblower, investigativen Journalismus und einen parlamentarischen Untersuchungsausschuss - etwa der Wirecard-Skandal, der auf Basis eines Whistleblower-Hinweises von Journalisten recherchiert und anschließend vom Bundestag aufgearbeitet wurde. Die Kontrolle staatlichen und wirtschaftlichen Handelns hängt also nicht allein am IFG.'
         sources:
-          - title: 'Beschluss des Koalitionsausschusses: SPD und Union planen Abschaffung des IFG - FragDenStaat'
-            url: 'https://fragdenstaat.de/artikel/policy/2026/07/spd-und-union-planen-abschaffung-des-ifg/'
-          - title: 'Staatliche Transparenz: Angriff auf Informationsfreiheit sorgt weiter für heftige Kritik - netzpolitik.org'
-            url: 'https://netzpolitik.org/2026/staatliche-transparenz-angriff-auf-informationsfreiheit-sorgt-weiter-fuer-heftige-kritik/'
+          - title: 'Schlussbericht des Wirecard-Untersuchungsausschusses - Deutscher Bundestag'
+            url: 'https://www.bundestag.de/dokumente/textarchiv/2021/kw25-de-3ua-bericht-847030'
+          - title: 'Wie der Wirecard-Skandal aufgedeckt wurde: Unter Oligarchen, Investoren und Spionen - Der Tagesspiegel'
+            url: 'https://www.tagesspiegel.de/wirtschaft/unter-oligarchen-investoren-und-spionen-4345762.html'
       neutral:
         text: 'Nach Angaben mehrerer großer Medien hat das IFG in der Vergangenheit zur Aufdeckung von Skandalen beigetragen, etwa im Zusammenhang mit der Maskenaffäre; der Tagesspiegel berichtet zudem, dass im vergangenen Jahr rund die Hälfte der knapp 19.000 IFG-Anträge an Bundesbehörden zumindest teilweise erfolgreich war.'
         sources:

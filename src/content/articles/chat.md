@@ -104,12 +104,12 @@ annotations:
           - title: 'Heftige Kritik der zuständigen Behörden: Pläne der Bundesregierung führen zu weniger Transparenz und mehr Bürokratie - netzpolitik.org'
             url: 'https://netzpolitik.org/2026/heftige-kritik-der-zustaendigen-behoerden-plaene-der-bundesregierung-fuehren-zu-weniger-transparenz-und-mehr-buerokratie/'
       counter:
-        text: "Eine offenere Fragestellung könnte lauten: 'Wie können wir sicherstellen, dass die Reform transparenzbedürfnisse mit Verwaltungsentlastung in Einklang bringt?'"
+        text: "Bereits nach geltendem Recht können Verwaltungsgerichte einzelne, tatsächlich rechtsmissbräuchliche Massenanfragen zurückweisen - ein Beleg dafür, dass das bestehende System unkontrolliert missbraucht würde und nur ein neues Kriterium wie das 'berechtigte Interesse' dies verhindern könnte, liegt bislang nicht vor."
         sources:
-          - title: 'Geplante Reform stößt auf Protest: Die Koalition darf die Informationsfreiheit nicht abschaffen - Der Tagesspiegel'
-            url: 'https://www.tagesspiegel.de/politik/geplante-reform-stosst-auf-protest-die-koalition-darf-die-informationsfreiheit-nicht-abschaffen-15834062.html'
-          - title: 'Linnemann: Zutrauen statt regulieren - CDU'
-            url: 'https://www.cdu.de/aktuelles/cdu-deutschlands/linnemann-zutrauen-statt-regulieren/'
+          - title: 'VG Köln, Urteil vom 18.03.2021 (Gerichtliche Prüfung von IFG-Massenanträgen und Rechtsmissbrauch)'
+            url: 'https://openjur.de/u/2338698.html'
+          - title: 'Regierung plant IFG-Reform: Informationsanfragen künftig nur noch für Privatpersonen? - beck-aktuell'
+            url: 'https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/informationsanfragen-privatpersonen-ifg-reform-kritik-2026-07-02'
       neutral:
         text: "Die Frage nach der Balance zwischen Bürgerrechten auf Information und den Kapazitäten der Verwaltung ist legitim und sollte offen diskutiert werden."
         sources:

@@ -51,12 +51,12 @@ annotations:
           - title: "Regierung plant IFG-Reform: Informationsanfragen künftig nur noch für Privatpersonen? - beck-aktuell"
             url: "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/informationsanfragen-privatpersonen-ifg-reform-kritik-2026-07-02"
       counter:
-        text: "Die Voraussetzungslosigkeit ist laut Experten der Kern des Informationsfreiheitsgesetzes. Es ermöglicht jedem Bürger und Organisationen Transparenz, ohne sich rechtfertigen zu müssen."
+        text: "Die Voraussetzungslosigkeit ist laut Experten der Kern des Informationsfreiheitsgesetzes und ermöglicht Transparenz, ohne dass sich Bürger oder Organisationen rechtfertigen müssen. Einen belegten Missbrauch durch 'Trittbrettfahrer' oder ausländische NGOs zeigen die vorliegenden Gerichtsentscheidungen nicht: Schon nach geltendem Recht können Gerichte einzelne, tatsächlich rechtsmissbräuchliche Massenanfragen zurückweisen - ein pauschaler Generalverdacht gegen alle Antragstellenden lässt sich daraus nicht ableiten."
         sources:
           - title: "Nein zur IFG-Reform - Ein offener Staat braucht das Informationsfreiheitsgesetz (Offene Kommunen NRW)"
             url: "https://oknrw.de/nein-zur-ifg-reform-ein-offener-staat-braucht-das-informationsfreiheitsgesetz/"
-          - title: 'Vom "Jedermannsrecht" zum Privileg für Wenige: Der Koalitionsausschuss empfiehlt die faktische Abschaffung der Informationsfreiheit - Verfassungsblog'
-            url: 'https://verfassungsblog.de/vom-jedermannsrecht-zum-privileg-fur-wenige/'
+          - title: "VG Köln, Urteil vom 18.03.2021 (Gerichtliche Prüfung von IFG-Massenanträgen und Rechtsmissbrauch)"
+            url: "https://openjur.de/u/2338698.html"
       neutral:
         text: "Die geplante Reform zielt darauf ab, das Auskunftsrecht durch den Nachweis eines 'berechtigten Interesses' einzuschränken. Kritiker warnen, dass dies Kollektivanfragen von NGOs faktisch unmöglich macht."
         sources:
