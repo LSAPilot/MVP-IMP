@@ -29,7 +29,7 @@ const EXAMPLES = [
     name: 'Chirp',
     kind: 'Kurznachrichten-Netzwerk',
     description:
-      'Sieh dir an, wie Legit einzelne Beiträge verschiedener Accounts im Trend #Viertagewoche einordnet.',
+      'Sieh dir an, wie Legit einzelne Beiträge verschiedener Accounts im Trend #IFGReform einordnet.',
   },
   {
     to: '/blog',
