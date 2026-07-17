@@ -24,7 +24,7 @@ export default function NewspaperPage() {
             <p className="font-ui text-[11px] uppercase tracking-[0.25em] text-editorial-muted">
               {formatDateLongDe(article.date)} · Nr. 164 · Einzelpreis 3,20&nbsp;€
             </p>
-            <p className="mt-2 font-editorial text-[2.6rem] font-bold tracking-tight text-editorial-text sm:text-[3.2rem]">
+            <p className="mt-2 font-editorial text-[2.6rem] font-bold tracking-tight text-editorial-text sm:text-[3.2rem] wrap-break-word">
               Die Tageschronik
             </p>
             <p className="mt-1 font-editorial text-[13px] italic text-editorial-muted">
@@ -48,7 +48,7 @@ export default function NewspaperPage() {
               <p className="mb-3 font-ui text-[12px] font-semibold uppercase tracking-[0.12em] text-editorial-accent">
                 Kommentar
               </p>
-              <h1 className="font-editorial text-[2.1rem] font-bold leading-[1.18] tracking-[-0.015em] text-editorial-text sm:text-[2.5rem]">
+              <h1 className="font-editorial text-[2.1rem] font-bold leading-[1.18] tracking-[-0.015em] text-editorial-text sm:text-[2.5rem] wrap-break-word">
                 {article.title}
               </h1>
               {article.subtitle && (
